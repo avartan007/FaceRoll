@@ -447,7 +447,7 @@ def subjectchoose():
                 try:
                     global cursor
                     connection = pymysql.connect(
-                        host='localhost', user='root', password='', db='Face_reco_fill')
+                        host='localhost', user='root', password='arnav_24', db='Face_reco_fill')
                     cursor = connection.cursor()
                 except Exception as e:
                     print(e)
