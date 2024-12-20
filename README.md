@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Attendance Management System using Face Recognition
 
@@ -110,3 +111,6 @@ Special thanks to the following:
 ---
 
 For any questions or issues, feel free to contact **[your email]**.
+=======
+# Ai-Attendance-Management-System-
+>>>>>>> 8ce84c62a2e448b777246f11a7d6cc19b3d5b325
