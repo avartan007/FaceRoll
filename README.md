@@ -33,17 +33,6 @@
 
 ---
 
-## 📸 Screenshots
-
-> Add screenshots of:
-
-- Dashboard
-- Student Registration
-- Face Recognition
-- Attendance Records
-
----
-
 ## 📂 Project Structure
 
 ```text
