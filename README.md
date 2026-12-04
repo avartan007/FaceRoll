@@ -1,4 +1,4 @@
-# 👁️ VisionAttend
+# FaceRoll
 
 > An AI-powered attendance management system that automates attendance using face recognition and computer vision.
 
@@ -36,7 +36,7 @@
 ## 📂 Project Structure
 
 ```text
-VisionAttend/
+FaceRoll/
 ├── Attendance/
 ├── StudentDetails/
 ├── TrainingImage/
@@ -55,9 +55,9 @@ VisionAttend/
 Clone the repository
 
 ```bash
-git clone https://github.com/avartan007/VisionAttend.git
+git clone https://github.com/avartan007/FaceRoll.git
 
-cd VisionAttend
+cd FaceRoll
 ```
 
 Install dependencies

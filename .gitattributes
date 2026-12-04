@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ipynb linguist-documentation
+*.yml linguist-vendored
+*.jpg binary
+*.png binary
